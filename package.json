@@ -1,0 +1,56 @@
+{
+  "name": "bb-plugin-agent-backlog",
+  "version": "0.1.0",
+  "description": "Turn your task backlog into a five-lane board where BB agents pick up work in their own threads and surface only what needs your call. Assign tasks to any connected provider and model using priority, tag, or keyword rules, or turn on autopilot to start queued work on a schedule. Agents report progress on the card, ask questions with answer buttons and deadlines, call a second agent for review, wait on other tasks or timestamps, and close tasks with a summary and evidence. Tasks live in a local SQLite database out of the box, with an optional external HTTP Backlog API backend; requires bb 0.50 or later and at least one configured agent provider.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nikushiks/bb-plugin-agent-backlog.git"
+  },
+  "keywords": [
+    "bb-plugin",
+    "kanban",
+    "tasks",
+    "board",
+    "sqlite",
+    "autopilot",
+    "routing",
+    "delegation",
+    "queue",
+    "workflow"
+  ],
+  "type": "module",
+  "engines": {
+    "bb": ">=0.50",
+    "bbPluginSdk": ">=0.6.157"
+  },
+  "bb": {
+    "name": "Agent Backlog",
+    "description": "Turn your task backlog into a five-lane board where BB agents pick up work in their own threads and surface only what needs your call. Assign tasks to any connected provider and model using priority, tag, or keyword rules, or turn on autopilot to start queued work on a schedule. Agents report progress on the card, ask questions with answer buttons and deadlines, call a second agent for review, wait on other tasks or timestamps, and close tasks with a summary and evidence. Tasks live in a local SQLite database out of the box, with an optional external HTTP Backlog API backend; requires bb 0.50 or later and at least one configured agent provider.",
+    "branding": {
+      "icon": "Columns2"
+    },
+    "server": "./server.ts",
+    "app": "./app.tsx",
+    "skills": ["skills"]
+  },
+  "bbMarketplace": {
+    "category": "tasks-and-workflows",
+    "secondaryCategories": ["agents-and-providers"]
+  },
+  "dependencies": {
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.157",
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "better-sqlite3": "^12.0.0",
+    "clsx": "^2.1.1",
+    "hono": "^4.11.9",
+    "tailwind-merge": "^3.7.0",
+    "typescript": "^5.7.0"
+  }
+}
