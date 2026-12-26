@@ -54,7 +54,9 @@ export default definePluginApp((app) => {
   });
   app.slots.experimental_tab({
     context: { kind: "nav-panel", panelId: "board" },
-    availability: "fixed",
+    // Not fixed: bb opens the panel by itself on the first fixed tab, and without
+    // a task this was the only one.
+    availability: "action",
     id: "rules",
     title: "Rules",
     icon: "SlidersHorizontal",
