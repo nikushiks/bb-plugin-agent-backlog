@@ -17,7 +17,7 @@ import { Button, Icon, Switch, cn } from "./ui";
 export const RULES_TAB = {
   id: "rules",
   context: { kind: "nav-panel", panelId: "board" },
-  availability: "fixed",
+  availability: "action",
 } as const;
 
 const PRIORITIES = [
